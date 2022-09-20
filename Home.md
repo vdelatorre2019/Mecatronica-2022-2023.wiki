@@ -20,4 +20,107 @@ sobre la programación en el ámbito de la róbotica.
 
 Mis redes sociales para más información en este [enlace](https://www.instagram.com/victorresss_/).
 
+# Mi bitácora
+
+# Primer nivel de encabezado
+## Segundo nivel de encabezado
+### Tercer nivel de encabezado
+
+#Texto
+
+Estoy en la primera linea.
+Sigo en la primera.
+
+Con dos espacios de linea salto a otra linea.
+
+#Crear una lista no ordenada con palabras en cursiva
+
+* Colores favoritos:
+  * *Azul*
+  * Amarillo
+  * *Verde*
+
+
+#Crear una lista ordenada con palabras en negrita 
+
+Colores favoritos:
+  1. **Azul**
+  2. Amarillo
+  3. **Verde**
+
+# Código en lenguaje c++
+
+```c++
+#include <iostream>
+
+int main() {
+    std::cout << "Hello World!";
+    return 0;
+}
+```
+
+# Código en lenguaje python
+
+```python
+# -- Ejemplo de código en python
+a = 2
+print("Programa en python")
+print(f"La variable a vale {a}")
+```
+
+# Código en cualquier lenguaje 
+
+```
+#include <iostream>
+
+int main() {
+    std::cout << "Hello World!";
+    return 0;
+}
+```
+
+# Código en una linea
+
+Esto es una ecuación en phython `x+y=5`.
+
+# Enlaces 
+
+## Enlaces externos
+
+En wikipedia encontramos más información sobre [markdown](https://es.wikipedia.org/wiki/Markdown)
+
+## Enlaces internos
+
+Aquí hay información sobre [los enlaces](#Enlaces) en markdwon
+
+# Imágenes
+
+Ponerlas siempre primero en nuestro repositorio.
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/raw/main/Logo-urjc.png)
+
+O con la URL de la imagen directamente de Internet(copiar dirección de imagen).
+
+
+![](https://www.regmurcia.com/servlet/integra.servlets.Imagenes?METHOD=VERIMAGEN_101949&nombre=Pato_de_granja_[Pato]_res_300.jpg)
+
+# Citas de Newton:
+
+> Todo cuerpo preserva su estado de reposo o movimiento uniforme y rectilíneo a no ser que sea obligado a cambiar su estado por fuerzas impresas sobre él.
+
+# Tablas
+
+|         | Col 1 | Col 2| Col 3| Col4 |
+|---------|-------|------|------|------|
+|  Fila 1 |   1   |   2  |   3  |  4   |
+|  Fila 2 |   2   |   4  |   6  |  8   |
+|  Fila 3 |   3   |   6  |   9  |  12  |
+
+|          |  node.js  | Django | Flask | Electron |
+|----------|-----------|--------|-------|----------|
+| Lenguaje | Js        | Python | Python| js       |
+| URL      | [link](https://nodejs.org/es/) | [link](https://www.djangoproject.com/)  | [Link](https://flask.palletsprojects.com/en/1.1.x/) | [Link](https://www.electronjs.org/) |
+| Versión  |  14.15.5  | 3.1.6  | 1.1.2 | 11.2.3 |
+
+
 
