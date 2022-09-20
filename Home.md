@@ -5,3 +5,7 @@ Welcome to the Mecatronica-2022-2023 wiki!
 Esto es una prueba
 
 **Este texto está en negrita**
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/raw/main/Logo-urjc.png)
+
+## Encabezado nivel 2
