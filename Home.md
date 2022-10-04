@@ -149,7 +149,6 @@ azul:
 ``` 
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/example1.svg)
-
 # Inkscape
 
 Este programa de dibujo en 2D nos permite dibujar sobre todo dibujos artísticos en archivos con formato svg,
@@ -164,7 +163,17 @@ Para practicar las diferentes técnicas de dibujo procederemos con los siguiente
 
 ## Cabeza de un robot
 
-https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto1.svg
+Este dibujo lo haremos sin utilizar la técnica de calcado, por lo que las dimensiones no importan.
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto1.svg)
+
+## Eslabón utilizando guías y ajustes a elementos
+
+Este eslabón está compuesto por la unión de dos círculos y un rectángulo. En este ejercicio ha sido necesario utilizar tanto
+guías verticales como horizontales para ser geométricamente perfecto.
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto2.svg)
+
+## Eslabón con medidas
 
 
 
