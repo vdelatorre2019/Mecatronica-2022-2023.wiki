@@ -178,12 +178,17 @@ guías verticales como horizontales para ser geométricamente perfecto.
 Este eslabón está dibujado con medidas exactas. Las flechas y las líneas auxiliares las he creado presionando primero 
 el botón derecho sobre la línea dibujada, luego relleno y borde y en estilo de trazo podemos seleccionar en guiones y 
 marcadores el patrón de las rayas auxiliares y el tipo de flecha respectivamente.
-
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto3.svg)
 
 ## Cadena cinemática
-
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto4.svg)
+
+## Técnica de calcado / Imágenes
+
+Con esta técnica podemos dibujar prácticamente cualquier cosa u objeto con su imagen original. También podemos pegar cualquier 
+imagen que queramos simplemente arrastrándola hacia nuestra página de documento desde cualquier carpeta.
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/dise%C3%B1o_calcado.svg)
 
 
 
