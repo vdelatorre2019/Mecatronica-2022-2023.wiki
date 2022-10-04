@@ -131,7 +131,41 @@ O con la URL de la imagen directamente de Internet(copiar dirección de imagen).
 | Versión  |  14.15.5  | 3.1.6  | 1.1.2 | 11.2.3 |
 
 
-Ahora vamos a practicar con ficheros en Markdown añadiendo simplemente al final del fichero la extensión .md.
+# Diseño 2D
+
+Podemos usar el formato SVG para la definición de gráficos 2D vectoriales.
+
+Estos tipos de ficheros en SVG están en formato XML. En este ejemplo vemos como este código nos permite dibujar un círculo
+azul:
+
+```
+<svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" >
+    <title>Estructura basica del SVG</title>
+    <style>
+        .circle {fill: blue}
+    </style>
+    <circle class="circle" cx="5" cy="5" r="5" />
+</svg>
+``` 
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/example1.svg)
+
+# Inkscape
+
+Este programa de dibujo en 2D nos permite dibujar sobre todo dibujos artísticos en archivos con formato svg,
+pero no es una herramienta específica de Dibujo técnico.
+
+Si pulsamos en el icono de la esquina inferior izquierda y luego nos fijamos en la parte superior izquierda
+podremos modifcar el tamaño de nuestra página:
+
+![Captura de pantalla de 2022-10-04 20-34-51](https://user-images.githubusercontent.com/90764556/193898404-5fb50f33-7785-4c8e-b649-1006c3340e20.png)
+
+Para practicar las diferentes técnicas de dibujo procederemos con los siguientes retos:
+
+## Cabeza de un robot
+
+https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto1.svg
+
 
 
 
