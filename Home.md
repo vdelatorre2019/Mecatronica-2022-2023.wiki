@@ -3,8 +3,10 @@ Welcome to the Mecatronica-2022-2023 wiki!
 # Encabezado nivel 1 de mi wiki
 
 Ahora vamos a practicar con ficheros en Markdown añadiendo simplemente al final del fichero la extensión .md.
+y que a su vez se pueden exportar en pdf:
 
 [test.md](https://github.com/vdelatorre2019/Mecatronica-2022-2023/raw/main/test.md)
+[test.pdf](https://github.com/vdelatorre2019/Mecatronica-2022-2023/files/9709588/test.pdf)
 
 
 Esto es una prueba
