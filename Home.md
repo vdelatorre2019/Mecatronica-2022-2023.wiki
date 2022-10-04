@@ -2,6 +2,11 @@ Welcome to the Mecatronica-2022-2023 wiki!
 
 # Encabezado nivel 1 de mi wiki
 
+Ahora vamos a practicar con ficheros en Markdown añadiendo simplemente al final del fichero la extensión .md.
+
+[test.md](https://github.com/vdelatorre2019/Mecatronica-2022-2023/raw/main/test.md)
+
+
 Esto es una prueba
 
 **Este texto está en negrita**
@@ -125,7 +130,6 @@ O con la URL de la imagen directamente de Internet(copiar dirección de imagen).
 
 Ahora vamos a practicar con ficheros en Markdown añadiendo simplemente al final del fichero la extensión .md.
 
-[test.md](https://github.com/vdelatorre2019/Mecatronica-2022-2023/files/9709554/test.md)
 
 
 
