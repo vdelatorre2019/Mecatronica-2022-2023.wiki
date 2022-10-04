@@ -181,6 +181,10 @@ marcadores el patrón de las rayas auxiliares y el tipo de flecha respectivament
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto3.svg)
 
+## Cadena cinemática
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto4.svg)
+
 
 
 
