@@ -175,6 +175,10 @@ guías verticales como horizontales para ser geométricamente perfecto.
 
 ## Eslabón con medidas
 
+Este eslabón está dibujado con medidas exactas. Las flechas y las líneas auxiliares las he creado de la siguiente manera:
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto3.svg)
+
 
 
 
