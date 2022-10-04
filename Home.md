@@ -175,7 +175,9 @@ guías verticales como horizontales para ser geométricamente perfecto.
 
 ## Eslabón con medidas
 
-Este eslabón está dibujado con medidas exactas. Las flechas y las líneas auxiliares las he creado de la siguiente manera:
+Este eslabón está dibujado con medidas exactas. Las flechas y las líneas auxiliares las he creado presionando primero 
+el botón derecho sobre la línea dibujada, luego relleno y borde y en estilo de trazo podemos seleccionar en guiones y 
+marcadores el patrón de las rayas auxiliares y el tipo de flecha respectivamente.
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/reto3.svg)
 
