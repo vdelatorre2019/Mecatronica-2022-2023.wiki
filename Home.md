@@ -214,5 +214,9 @@ Una vez importado aplicamos la operación de extrusión, como por ejemplo una ex
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2018-07-27.png)
 
+Por último, utilizando la operación de diferencia hacemos el vaciado en forma de corazón.
 
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2018-07-58.png)
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2018-08-36.png)
 
