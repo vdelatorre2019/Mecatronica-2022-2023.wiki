@@ -210,5 +210,9 @@ Cuadramos la base y el corazón para que tengan el mismo origen y lo importamos 
 
 
 
+Una vez importado aplicamos la operación de extrusión, como por ejemplo una extrusión normal, para tener altura en el eje z.
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2018-07-27.png)
+
 
 
