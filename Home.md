@@ -204,9 +204,9 @@ Para hacer esta moneda con un vaciado en forma de corazon, primero dibujamos un 
 
 
 
-y lo importamos a FreeCad.
+Cuadramos la base y el corazón para que tengan el mismo origen y lo importamos a FreeCad.
 
-
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2018-06-59.png)
 
 
 
