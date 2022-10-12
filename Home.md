@@ -246,3 +246,7 @@ Utilizando las restricciones de igualdad para que todos los taladros sean iguale
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2020-25-04.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2020-30-22.png)
+
+## Reto 4: Soporte para móvil
+
+
