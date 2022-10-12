@@ -235,3 +235,14 @@ Una vez tenemos el boceto dibujado, lo transformamos a 3D extruyendo desde Parts
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2019-04-35.png)
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2019-09-38.png)
+
+## Reto 3: Pieza de mecano
+
+Para dibujar una pieza de mecano de 5 agujeros, dibujamos primero su propio croquis.
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2020-16-23.png)
+
+Utilizando las restricciones de igualdad para que todos los taladros sean iguales y las restricciones de simetría para que las posiciones de los botones de la derecha sean las mismas que los de la izquierda y lo extruimos 3mm en dirección normal nos queda la pieza final:
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2020-25-04.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2020-30-22.png)
