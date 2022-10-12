@@ -190,6 +190,22 @@ imagen que queramos simplemente arrastrándola hacia nuestra página de document
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L2-bis/dise%C3%B1o_calcado.svg)
 
+# Operaciones fundamentales con croquis
+
+Los diseños 3D se pueden realizar a partir de dibujos 2D, que llamamos croquis 
+
+## Reto 1: Moneda Corazón SVG
+
+Para hacer esta moneda con un vaciado en forma de corazon, primero dibujamos un corazon y la base de la moneda en 2D con Inkscape 
+
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2018-06-27.png)
+
+
+
+
+y lo importamos a FreeCad.
+
 
 
 
