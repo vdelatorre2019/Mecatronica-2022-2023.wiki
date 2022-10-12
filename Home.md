@@ -230,6 +230,8 @@ Primero hacemos un boceto de la cabeza del robot utilizando el sketcher y activa
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2019-04-16.png)
 
+Una vez tenemos el boceto dibujado, lo transformamos a 3D extruyendo desde Parts y dándole altura en el eje z y le damos color.
+
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2019-04-35.png)
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2019-09-38.png)
