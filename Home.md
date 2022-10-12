@@ -220,3 +220,16 @@ Por último, utilizando la operación de diferencia hacemos el vaciado en forma 
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2018-08-36.png)
 
+
+## Reto 2: Cabeza de robot
+
+Primero hacemos un boceto de la cabeza del robot utilizando el sketcher y activando la rejilla(grid).
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2019-03-29.png)
+
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2019-04-16.png)
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2019-04-35.png)
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-12%2019-09-38.png)
