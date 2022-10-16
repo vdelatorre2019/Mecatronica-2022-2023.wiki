@@ -264,7 +264,7 @@ plano zx y usamos una extrusión de revolución alrededor del eje z:
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2021-58-34.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2021-59-32.png)
 
-
+## Reto 6: Tope con tornillo y tuerca
 
 
 
