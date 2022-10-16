@@ -249,4 +249,13 @@ Utilizando las restricciones de igualdad para que todos los taladros sean iguale
 
 ## Reto 4: Soporte para móvil
 
+Para dibujar un soporte para móvil, lo primero que hacemos es su respectivo croquis colocando el boceto
+en el plano zy y lo extruimos 28 mm a lo largo del eje:
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2021-32-55.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2021-33-35.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2021-34-15.png)
+
+
+
 
