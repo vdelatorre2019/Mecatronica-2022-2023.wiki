@@ -256,6 +256,16 @@ en el plano zy y lo extruimos 28 mm a lo largo del eje:
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2021-33-35.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2021-34-15.png)
 
+## Reto 5: Ficha
+
+Para constuir esta ficha en 3D, para jugar a juegos de mesa dibujamos su croquis en primer lugar sobre el 
+plano zx y usamos una extrusión de revolución alrededor del eje z:
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2021-58-34.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2021-59-32.png)
+
+
+
 
 
 
