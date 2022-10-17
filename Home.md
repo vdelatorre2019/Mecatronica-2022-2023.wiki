@@ -266,6 +266,23 @@ plano zx y usamos una extrusión de revolución alrededor del eje z:
 
 ## Reto 6: Tope con tornillo y tuerca
 
+Para diseñar este tope de eje con tornillo y alojamiento para tuerca, utilizamos el banco de prueba Part Design.
+Definimos primero el croquis del cuerpo y lo extruimos.
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2022-17-46.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2022-19-58.png)
+
+Hacemos ahora el croquis del hueco del tornillo y su respectivo vaciado:
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-11-51.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-13-44.png)
+
+Ahora hacemos el vaciado del hueco de la tuerca con su croquis:
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-31-37.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-35-38.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-35-49.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-37-22.png)
+
 
 
 
