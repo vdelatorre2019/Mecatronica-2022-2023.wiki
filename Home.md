@@ -272,11 +272,11 @@ Definimos primero el croquis del cuerpo y lo extruimos.
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2022-17-46.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-16%2022-19-58.png)
 
-Hacemos ahora el croquis del hueco del tornillo y su respectivo vaciado:
+Hacemos ahora el croquis del hueco del tornillo y su respectivo vaciado con la herramienta de agujero:
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-11-51.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-13-44.png)
 
-Ahora hacemos el vaciado del hueco de la tuerca con su croquis:
+Ahora hacemos el vaciado del hueco de la tuerca con su croquis con la herramienta de vaciado:
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-31-37.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-35-38.png)
