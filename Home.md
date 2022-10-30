@@ -283,6 +283,11 @@ Ahora hacemos el vaciado del hueco de la tuerca con su croquis con la herramient
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-35-49.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-17%2010-37-22.png)
 
+# Diseño de una pinza simple pasiva
 
+Para poder diseñar una pinza parecida a nuestra mano y llevarla a 3D, lo primero que hacemos es tomar fotos nuestra mano abierta y cerrada,
+la importamos a 2D con Inkscape, y gracias a la técnica de calcado tenemos la forma de nuestra mano para poder trabajar sobre ella: 
 
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-19%2020-44-56.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-19%2020-47-33.png)
 
