@@ -297,3 +297,9 @@ a partir de esos puntos hacemos un boceto de las piezas que formarán la pinza. 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-19%2021-02-13.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-17-07.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-24-03.png)
+
+Importamos las piezas (svg) en Freecad y las extruimos para darles volúmen. Finalmente, usando geometría constructiva creamos las piezas para tener el ensamblaje de la pinza real, que se pueda construir:
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-32-41.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-58-57.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-59-42.png)
