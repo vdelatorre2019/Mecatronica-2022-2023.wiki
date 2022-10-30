@@ -291,3 +291,9 @@ la importamos a 2D con Inkscape, y gracias a la técnica de calcado tenemos la f
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-19%2020-44-56.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-19%2020-47-33.png)
 
+Obtenemos los puntos principales: centro de rotación, extremos de los dedos y límites del dibujo en general y 
+a partir de esos puntos hacemos un boceto de las piezas que formarán la pinza. Haz también un escalado para que el dibujo esté a tamaño real:
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-19%2021-02-13.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-17-07.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-24-03.png)
