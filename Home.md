@@ -368,3 +368,5 @@ Hacemos ahora un copy & paste del circuito anterior controlar diferentes leds me
 finalmente dos circuitos en paralelo e independientes.
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-18-49.png)
+
+### Ejercicio 5-1: Conectar un pulsador a los LEDs pares (con la etiqueta Boton1). Conectar el otro pulsador a los LEDs impares (con la etiqueta Boton2)
