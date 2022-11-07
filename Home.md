@@ -378,6 +378,8 @@ Para la manipulación de bits podemos hacer uso de la puerta NOT, en la que un 1
 
 ## Reto 6: Pulsador invertido
 
+En este reto se nos pide el comportamiento inverso, tener un LED encendido y al apretar el pulsador se apaga.
+
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-42-23.png)
 
 
