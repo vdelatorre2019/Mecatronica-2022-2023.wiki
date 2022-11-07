@@ -374,7 +374,7 @@ finalmente dos circuitos en paralelo e independientes.
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-40-22.png)
 
 # Modificando un Bit: NOT
-Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 se convierte en 1
+Para la manipulación de bits podemos hacer uso de la puerta NOT, en la que un 1 se convierte en 0 y un 0 se convierte en 1.
 
 ## Reto 6: Pulsador invertido
 
