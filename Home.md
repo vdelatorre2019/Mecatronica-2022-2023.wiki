@@ -324,3 +324,11 @@ Los ficheros fuente de los circuitos de Icestudio son ficheros de texto en forma
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-07%2023-17-45.png)
 
 ## Reto 1: Encender un LED
+
+
+Para poder encender un led simplemente necesitamos un bit constante a 1 conectado a un bloque básico de salida en el que seleccionaremos
+el led que queramos encender de la placa. Los pines de salida se colocarán en la derecha y los de entrada a la izquierda. También 
+podemos añadir texto con un bloque básico de información.
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-07%2023-23-22.png)
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-07%2023-27-21.png)
