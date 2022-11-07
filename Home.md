@@ -332,3 +332,5 @@ podemos añadir texto con un bloque básico de información.
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-07%2023-23-22.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-07%2023-27-21.png)
+
+## Reto 2: Encender dos LEDs
