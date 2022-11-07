@@ -311,3 +311,16 @@ Una vez hemos comprobado que nuestra FPGA Alhambra II funciona correctamente y h
 instalamos las colecciones iceK, iceWires, iceIO, iceGates, iceMux, iceCoders, iceFF y Jedi:
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-07%2023-05-04.png)
+
+
+Abrimos ahora el circuito del ejemplo 1 de la colección por defecto para encender un led y activamos la opción para ver los recursos que consume nuestra FPGA en la parte inferior una vez cargado un circuito. Para poder ejecutar un programa primero hay que darle a sintetizar y luego a cargar en 
+la parte inferior derecha:
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-07%2023-16-27.png)
+
+
+Los ficheros fuente de los circuitos de Icestudio son ficheros de texto en formato JSON(.ice):
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-07%2023-17-45.png)
+
+## Reto 1: Encender un LED
