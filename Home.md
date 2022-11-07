@@ -340,10 +340,13 @@ diferentes
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-02-12.png)
 
-### Ejercicio 2-1: Encender 4 LEDs
 
 ## Reto 3: Encendiendo un LED con etiquetas 
 
 Podemos hace uso de etiquetas de entrada y salida también para que haya conexión entre bloques sin necesidad de tirar cables.
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-07-45.png)
+
+
+# Entradas y pulsadores
+## Reto 4: Pulsador controlando un LED
