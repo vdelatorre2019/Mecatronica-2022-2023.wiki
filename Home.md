@@ -383,4 +383,10 @@ parte conectamos el otro pulsador a otro LED, sin NOT, para comparar
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-42-23.png)
 
+## Reto 7: Dos LEDs en oposición de fase
+
+Se nos pide hacer un circuito de un pulsador conectado a dos LEDs. Los LEDs siempre están en estados diferentes: cuando uno encendido, el otro apagado, y vice-versa
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-50-53.png)
+
 
