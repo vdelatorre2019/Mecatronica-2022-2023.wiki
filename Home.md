@@ -306,3 +306,8 @@ Importamos las piezas (svg) en Freecad y las extruimos para darles volúmen. Fin
 
 
 # FPGAs
+
+Una vez hemos comprobado que nuestra FPGA Alhambra II funciona correctamente y ha pasado todos los test de comprobación, nos 
+instalamos las colecciones iceK, iceWires, iceIO, iceGates, iceMux, iceCoders, iceFF y Jedi:
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-07%2023-05-04.png)
