@@ -392,3 +392,6 @@ Se nos pide hacer un circuito de un pulsador conectado a dos LEDs. Los LEDs siem
 ### Ejercicio 7-1: Con un único pulsador hacer que se enciendan los LEDs pares al apretarlo, y los impares al soltarlo
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-56-33.png)
+
+# Buses
+## Reto 8: Dos leds y dos pulsadores en buses
