@@ -350,3 +350,8 @@ Podemos hace uso de etiquetas de entrada y salida tambi√©n para que haya conexi√
 
 # Entradas y pulsadores
 ## Reto 4: Pulsador controlando un LED
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-18-37.png)
+## Reto 5: Dos pulsadores controlando un LED cada uno
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-18-49.png)
