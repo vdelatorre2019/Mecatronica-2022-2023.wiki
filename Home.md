@@ -340,6 +340,13 @@ diferentes
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-02-12.png)
 
+### Ejercicio 2-1: Encender 4 LEDs
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-29-04.png)
+
+### Ejercicio 2-2: Encennder 8 LEDs
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-30-40.png)
 
 ## Reto 3: Encendiendo un LED con etiquetas 
 
@@ -351,7 +358,13 @@ Podemos hace uso de etiquetas de entrada y salida también para que haya conexi�
 # Entradas y pulsadores
 ## Reto 4: Pulsador controlando un LED
 
+Para hacer un control directo del botón al LED, definimos un pulsador de entrada: SW1 conectado directamente al led y 
+si no está pulsado entra un 0 y si está pulsado entra un 1
+
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-18-37.png)
 ## Reto 5: Dos pulsadores controlando un LED cada uno
+
+Hacemos ahora un copy & paste del circuito anterior controlar diferentes leds mediante dos pulsadores independientes, teniendo 
+finalmente dos circuitos en paralelo e independientes.
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-18-49.png)
