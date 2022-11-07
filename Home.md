@@ -303,3 +303,6 @@ Importamos las piezas (svg) en Freecad y las extruimos para darles volúmen. Fin
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-32-41.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-58-57.png)
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-10-30%2018-59-42.png)
+
+
+# FPGAs
