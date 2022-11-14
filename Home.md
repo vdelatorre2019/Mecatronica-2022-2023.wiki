@@ -399,3 +399,25 @@ Los buses son muy útiles en los casos en los que por ejemplo tengamos uno o var
 tirar numerosos cables a cada led y tardaríamos mucho. En cambio podríamos agrupar los botones en un bus y los leds en otro bus y 
 conectar ambos buses con un solo cable.
 ## Reto 8: Dos leds y dos pulsadores en buses
+
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2020-20-44.png)
+
+## Reto 9: Etiquetas y buses
+
+![]()
+
+## Reto 10: Mostrando un número en los 8 LEDs
+
+![]()
+
+## Reto 11: Separando y juntando buses
+
+![]()
+
+# Sensores binarios
+
+## Reto 1: Detector IR sonoro
+
+# Reto 2: Encoder con IR
+
+
