@@ -404,23 +404,36 @@ conectar ambos buses con un solo cable.
 
 ## Reto 9: Etiquetas y buses
 
+En este reto, el botón 1 encenderá el led 0 y 2 y el botón 2 el led 1 y 3.
+
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2020-26-57.png)
 
 ## Reto 10: Mostrando un número en los 8 LEDs
+
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2020-34-18.png)
 
 ## Reto 11: Separando y juntando buses
 
+Separamos la constante de 8 bits del anterior reto en 2 de 4 y la volvemos a juntar con join y mostramos el resultado en 8 leds.
+
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2020-41-50.png)
 
 # Sensores binarios
 
+Creamos pulsos de señales y si encendemos un led a una frecuencia de 50 Hz no será apreciable al ojo humano, habría que bajarlo.
+
 ## Reto 1: Detector IR sonoro
+
+Se nos pide diseñar un circuito que emita un pitido cuando el sensor IR detecte el color negro, y que se apague cuando detecte blanco y  enviando también un pulso de señal de 1 cada 1000 Hz.
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2021-15-23.png)
 
 ## Reto 2: Encoder con IR
+
+Diseñamos un circuito que cada vez que se interrumpa el infrarrojo se emita un pitido en el zumbador
+
+
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2021-19-08.png)
 
