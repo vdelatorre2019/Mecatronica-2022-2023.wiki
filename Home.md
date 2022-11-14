@@ -394,4 +394,8 @@ Se nos pide hacer un circuito de un pulsador conectado a dos LEDs. Los LEDs siem
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-08%2000-56-33.png)
 
 # Buses
+
+Los buses son muy útiles en los casos en los que por ejemplo tengamos uno o varios botones que enciendan numerosos leds, pues tendríamos que 
+tirar numerosos cables a cada led y tardaríamos mucho. En cambio podríamos agrupar los botones en un bus y los leds en otro bus y 
+conectar ambos buses con un solo cable.
 ## Reto 8: Dos leds y dos pulsadores en buses
