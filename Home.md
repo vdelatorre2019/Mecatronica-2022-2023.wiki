@@ -437,3 +437,9 @@ Diseñamos un circuito que cada vez que se interrumpa el infrarrojo se emita un 
 
 ![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2021-19-08.png)
 
+# Señales y tiempo
+
+Un contador de dos bits se encuentra en la colección jedi-master, varios y contadores y seleccionamos el de dos bits. Si conecto un 
+botón al pin del contador, cuando pulso el botón se genera un nuevo evento(pulso).
+
+En la parte de arriba del pin, está la señal conectada al reloj del sistema y si me llega un tic incremento el contador en 1 hasta 7(2 bits) y si llega a 7 e incremento se pone a 0.
