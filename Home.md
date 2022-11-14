@@ -443,3 +443,9 @@ Un contador de dos bits se encuentra en la colección jedi-master, varios y cont
 botón al pin del contador, cuando pulso el botón se genera un nuevo evento(pulso).
 
 En la parte de arriba del pin, está la señal conectada al reloj del sistema y si me llega un tic incremento el contador en 1 hasta 7(2 bits) y si llega a 7 e incremento se pone a 0.
+
+# Biestables 
+
+Si diseñamos un generador de señal de 50Hz y hacemos los cálculos, incrementando el contador del sistema con los datos correspondientes, podremos ver que no se enciende el led al que lo hayamos conectado, ya que necesitamos más energía y para ello haremos uso de biestables.
+
+Los biestables me dan más energía pero me divide la frecuencia a la mitad, en este caso a 25 Hz por lo que tendremos que diseñar un generador con el doble de la frecuencia de la que yo necesito.
