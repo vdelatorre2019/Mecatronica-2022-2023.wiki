@@ -404,20 +404,23 @@ conectar ambos buses con un solo cable.
 
 ## Reto 9: Etiquetas y buses
 
-![]()
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2020-26-57.png)
 
 ## Reto 10: Mostrando un número en los 8 LEDs
 
-![]()
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2020-34-18.png)
 
 ## Reto 11: Separando y juntando buses
 
-![]()
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2020-41-50.png)
 
 # Sensores binarios
 
 ## Reto 1: Detector IR sonoro
 
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2021-15-23.png)
+
 # Reto 2: Encoder con IR
 
+![](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/L4-bis/Captura%20de%20pantalla%20de%202022-11-14%2021-19-08.png)
 
