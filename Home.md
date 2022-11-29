@@ -449,3 +449,33 @@ En la parte de arriba del pin, está la señal conectada al reloj del sistema y 
 Si diseñamos un generador de señal de 50Hz y hacemos los cálculos, incrementando el contador del sistema con los datos correspondientes, podremos ver que no se enciende el led al que lo hayamos conectado, ya que necesitamos más energía y para ello haremos uso de biestables.
 
 Los biestables me dan más energía pero me divide la frecuencia a la mitad, en este caso a 25 Hz por lo que tendremos que diseñar un generador con el doble de la frecuencia de la que yo necesito.
+
+# Proyecto
+
+## Arduino vs Raspberry
+
+Primero necesitamos pensar que micro controlador será el que mejor se adapte a nuestro proyecto o usar por ejemplo una Raspberry Pi.
+Las razones principales por las que sería mejor usar un micro controlador como un Arduino en lugar de una Raspberry Pi es que la primera ejecuta inmediatamente la tarea para la que la hemos programado y con una simple batería podremos cargar nuestro programa y ejecutarlo en cualquier sitio, mientras que la segunda requiere de un sistema operativo completo para poder utilizarla de una u otra manera, por lo que su inicio es un poco más lento.
+
+Esto tiene una repercusión directa en los proyectos de electrónica. Tareas que pueden realizarse simplemente añadiendo unas líneas de código como hacer que un LED se encienda es muy sencillo en Arduino, en cambio, para hacer lo mismo en una Raspberry Pi hay que descargar e instalar las librerías para controlar los puertos donde lo vayas a conectar, compilar el programa y ejecutarlo.
+
+También al disponer de micro servos hay que tener en cuenta el tamaño ya que con mucho peso no podrán ser capaces de desplazarse de manera óptima, por lo que usar un Arduino Nano es la mejor opción en este aspecto debido a su pequeño tamaño en comparación con una Raspberry Pi.
+
+## Piezas
+
+### Pieza base
+Para que pueda desplazarse sin ningún problema, una opción sería hacer una base con forma de esfera, de tal manera que se vaya deslizando por el suelo y quede mejor estéticamente. Teniendo en cuenta que no pueden ser medidas muy grandes porque sino los servos no tendrían suficiente potencia para soportar las piezas, he decidido hacer una base de unos 5 cm.
+
+### Pieza agarre
+
+Necesitamos ahora que esta base vaya enganchada a un agarre que se adapte al servo que estemos usando y con una parte abierta para que no interfiera en la salida de cada cable que salen de los servos.
+Las medidas usadas son las siguientes.
+
+### Pieza aspa
+
+El siguiente paso será diseñar una pieza que vaya conectada al siguiente servo para posteriormente tener una pieza común que una ambas, conseguir un movimiento lineal y simultáneo entre todos los servos.
+Esta pieza deberá ir enganchada a la aspa del servo continuo que consistirá en un pequeño rectángulo extruido con la forma incrustada del aspa en el que irá colocado con varios tornillos, por lo que las medidas dependerán del servo que estemos usando, ya que las aspas de cada modelo son distintas. 
+
+Un problema al que nos vamos a tener que en disponemos de distintos modelos de servos y por consiguiente diferentes aspas. Esto se puede solucionar simplemente haciendo la forma del aspa general un poco más grande para que se ajuste a cada uno y atornillar la pieza así de la mejor manera posible.
+
+
