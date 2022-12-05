@@ -487,5 +487,14 @@ y así la base se pueda apoyar bien y se puedan atornillar bien los tornillos en
 ### Pieza base Arduino 
 
 
+Por otra parte, también será necesaria una pieza que sujete la placa del Arduino Nano. Para que este eslavón se pueda deslizar fácilmente, tendrá incorporada una base esférica para que pueda rotar, ya que esta estará conectada al primer servo-motor. Esta base tendrá un radio 
+de 4 cm por lo que tendrá más altura que las demás bases y habría que realizar simplemente operaciones de resta hasta que encajen en altura
+todas las bases. 
+
+Finalmente, irá unida a la pieza que va conectada al aspa del servo, que por otra parte se tuvo que quitar la cavidad en la que iba situada
+el aspa, ya que disponíamos de servos diferentes con aspas de distinto tamaño y quitando esta cavidad y atornillando directamente el aspa
+de cualquier servo, se soluciona este problema. La pieza diseñada tendrá la siguiente [forma](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/base_arduino.png).
+
+
 
 
