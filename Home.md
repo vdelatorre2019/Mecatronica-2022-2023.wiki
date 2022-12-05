@@ -478,4 +478,9 @@ Esta pieza deberá ir enganchada a la aspa del servo continuo que consistirá en
 
 Un problema al que nos vamos a tener que en disponemos de distintos modelos de servos y por consiguiente diferentes aspas. Esto se puede solucionar simplemente haciendo la forma del aspa general un poco más grande para que se ajuste a cada uno y atornillar la pieza así de la mejor manera posible.
 
+### Primera aproximación 
+
+Para esta [primera](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/primera_pieza1.jpg) [pieza](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/primera_pieza2.jpg) [impresa](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/primera_pieza3.jpg), el principal problema fue que en la base y en la cavidad para poner el aspa de los servos, el laminador 
+se tenía que apoyar sobre una base para imprimir bien esas partes por lo que se tuvo que quitar esa base con una herramienta que corte
+y así la base se pueda apoyar bien y se puedan atornillar bien los tornillos en esa cavidad.
 
