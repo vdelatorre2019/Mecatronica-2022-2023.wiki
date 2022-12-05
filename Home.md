@@ -480,7 +480,7 @@ Un problema al que nos vamos a tener que en disponemos de distintos modelos de s
 
 ### Primera aproximación 
 
-Para esta [primera](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/primera_pieza11.jpg) [pieza](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/primera_pieza2.jpg) [impresa](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/primera_pieza3.jpg), el principal problema fue que en la base y en la cavidad para poner el aspa de los servos, el laminador 
+Para esta [primera](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/primera_pieza11.jpg) [pieza](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/primera_pieza22.jpg) [impresa](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/primera_pieza33.jpg), el principal problema fue que en la base y en la cavidad para poner el aspa de los servos, el laminador 
 se tenía que apoyar sobre una base para imprimir bien esas partes por lo que se tuvo que quitar esa base con una herramienta que corte
 y así la base se pueda apoyar bien y se puedan atornillar bien los tornillos en esa cavidad.
 
