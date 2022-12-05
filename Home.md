@@ -466,7 +466,7 @@ También al disponer de micro servos hay que tener en cuenta el tamaño ya que c
 ### Pieza base
 Para que pueda desplazarse sin ningún problema, una opción sería hacer una base con forma de esfera, de tal manera que se vaya deslizando por el suelo y quede mejor estéticamente. Teniendo en cuenta que no pueden ser medidas muy grandes porque sino los servos no tendrían suficiente potencia para soportar las piezas, he decidido hacer una [base](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/base.png) de unos 5 cm.
 
-### Pieza agarre
+### [Pieza agarre](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/base_con_agarre.png)
 
 Necesitamos ahora que esta base vaya enganchada a un agarre que se adapte al servo que estemos usando y con una parte abierta para que no interfiera en la salida de cada cable que salen de los servos.
 Las medidas usadas para la [pieza](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/diagrama_base.png) final con el agarre son las [siguientes](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/medidas_base_agarre.png).
