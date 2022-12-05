@@ -484,7 +484,7 @@ Para esta [primera](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob
 se tenía que apoyar sobre una base para imprimir bien esas partes por lo que se tuvo que quitar esa base con una herramienta que corte
 y así la base se pueda apoyar bien y se puedan atornillar bien los tornillos en esa cavidad.
 
-### Pieza base Arduino 
+### Pieza base placa Arduino 
 
 
 Por otra parte, también será necesaria una pieza que sujete la placa del Arduino Nano. Para que este eslavón se pueda deslizar fácilmente, tendrá incorporada una base esférica para que pueda rotar, ya que esta estará conectada al primer servo-motor. Esta base tendrá un radio 
