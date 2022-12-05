@@ -469,7 +469,7 @@ Para que pueda desplazarse sin ningún problema, una opción sería hacer una ba
 ### Pieza agarre
 
 Necesitamos ahora que esta base vaya enganchada a un agarre que se adapte al servo que estemos usando y con una parte abierta para que no interfiera en la salida de cada cable que salen de los servos.
-Las medidas usadas son las [siguientes](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/medidas_base_agarre.png).
+Las medidas usadas para la [pieza](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/diagrama_base.png) final con el agarre son las [siguientes](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob/main/proyecto/medidas_base_agarre.png).
 
 ### Pieza aspa
 
