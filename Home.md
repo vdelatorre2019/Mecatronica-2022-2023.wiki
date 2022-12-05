@@ -484,3 +484,8 @@ Para esta [primera](https://github.com/vdelatorre2019/Mecatronica-2022-2023/blob
 se tenía que apoyar sobre una base para imprimir bien esas partes por lo que se tuvo que quitar esa base con una herramienta que corte
 y así la base se pueda apoyar bien y se puedan atornillar bien los tornillos en esa cavidad.
 
+### Pieza base Arduino 
+
+
+
+
